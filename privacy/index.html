@@ -389,6 +389,18 @@ article h2{font-size:26px;margin:32px 0 14px}
  ]
 }
 </script>
+<style id="golden-drawer-fit">
+@media (max-width:480px) {
+  footer .wrap {grid-template-columns:repeat(2,minmax(0,1fr));}
+  footer .wrap > * {min-inline-size:0;overflow-wrap:anywhere;}
+  .cards {grid-template-columns:minmax(0,1fr);}
+}
+
+@media (max-width:768px) {
+  #mob-drawer[hidden] { display:none!important;transform:none!important; }
+  #mob-toggle:focus-visible { outline:2px solid var(--ink);outline-offset:2px; }
+}
+</style>
 </head><body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <div class="topbar"><div class="wrap topbar-inner"><span>Golden · Arvada · Lakewood · Jefferson County</span><span class="topbar-hours">Open 24/7 Emergency Response · <a href="tel:+13035523896"><b>(303) 552-3896</b></a></span></div></div>
@@ -404,7 +416,7 @@ article h2{font-size:26px;margin:32px 0 14px}
 <li><a href="/contact/">Contact</a></li>
 <li><a class="btn berry nav-cta" href="tel:+13035523896">Call Now</a></li>
 </ul>
-<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle"></button>
+<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
 </div></nav></header>
 <div aria-label="Navigation menu" aria-modal="true" class="mob-drawer" hidden="" id="mob-drawer" role="dialog">
 <div class="drawer-inner">
